@@ -1,0 +1,10 @@
+[
+  {
+    "UserId": "alice",
+    "PasswordHash": "AQAAAAIAAYagAAAAEKmvNI0mfxS8BwUcnkc9/ZpPwk0DvigLLWhDLWPEN5NCywYHO0FNNx\u002BzOEvCxNmt6g=="
+  },
+  {
+    "UserId": "test3",
+    "PasswordHash": "AQAAAAIAAYagAAAAEL6isGFGnhWalU0yeUb78tc7rJQjrVfKv3qKJ92yBPNILhAGy4ZsUgNVEDn1p\u002BERBg=="
+  }
+]
